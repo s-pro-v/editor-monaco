@@ -407,7 +407,7 @@ aside.sidebar {
 .projects-content {
     display: none;
     padding: 10px;
-    max-height: 570px;
+    max-height: 592px;
     overflow-y: auto;
     font-size: 0.8rem;
     background: var(--bg-color);
